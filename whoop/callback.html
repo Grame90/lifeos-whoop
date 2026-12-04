@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Возврат в Life OS</title>
+<script>
+  // Пересылка ответа WHOOP (code, state или error) на локальный сайт Life OS. Ничего не хранит и никуда не отправляет.
+  location.replace("http://localhost:3217/api/integrations/whoop/callback" + location.search);
+</script>
+</head>
+<body style="font-family:system-ui;padding:2rem">
+<p>Возвращаю в Life OS… Если ничего не произошло, убедитесь, что Life OS запущен на этом компьютере.</p>
+</body>
+</html>
